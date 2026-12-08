@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RevistasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_green_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/uteq_green_100</item>
+        <item name="colorOnPrimaryContainer">@color/uteq_green_900</item>
+        <item name="colorSecondary">@color/uteq_gold</item>
+        <item name="colorSecondaryContainer">@color/uteq_gold_100</item>
+        <item name="colorOnSecondaryContainer">@color/uteq_gold_900</item>
+        <item name="colorOutline">@color/outline</item>
+        <!-- Superficies neutras verdosas (evita el tinte lila por defecto de Material 3) -->
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/uteq_green_50</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainerLowest">@color/white</item>
+        <item name="colorSurfaceContainerLow">#F7FAF8</item>
+        <item name="colorSurfaceContainer">#F1F6F2</item>
+        <item name="colorSurfaceContainerHigh">#EAF1EC</item>
+        <item name="colorSurfaceContainerHighest">#E3ECE6</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="materialAlertDialogTheme">@style/Dialogo.Uteq</item>
+        <!-- Tarjetas elevadas en blanco puro (sin el tinte verde de elevación) -->
+        <item name="elevationOverlayEnabled">false</item>
+    </style>
+
+    <!-- Tarjeta elevada con sombra suave verdosa en lugar de borde -->
+    <style name="Card.Uteq" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardElevation">3dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="rippleColor">@color/uteq_green_100</item>
+        <item name="android:outlineAmbientShadowColor">@color/shadow_green</item>
+        <item name="android:outlineSpotShadowColor">@color/shadow_green</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Tipografía -->
+    <style name="Texto.Titulo" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:lineSpacingMultiplier">1.08</item>
+    </style>
+
+    <!-- Títulos de artículos con serifa: aire académico -->
+    <style name="Texto.Titulo.Articulo">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:lineSpacingMultiplier">1.12</item>
+    </style>
+
+    <style name="Texto.Accion" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/uteq_green_700</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Diálogo del resumen con esquinas amplias y título con serifa -->
+    <style name="Dialogo.Uteq" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/Dialogo.Forma</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Dialogo.Titulo</item>
+        <item name="colorPrimary">@color/uteq_green_700</item>
+    </style>
+
+    <style name="Dialogo.Forma" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Dialogo.Titulo" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/uteq_green_900</item>
+    </style>
+
+    <style name="Chip.Uteq" parent="">
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textColor">@color/uteq_green_900</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Chip.Uteq.Gold">
+        <item name="android:background">@drawable/bg_chip_gold</item>
+        <item name="android:textColor">@color/uteq_gold_900</item>
+    </style>
+
+    <style name="Cover" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Icono.Fila" parent="">
+        <item name="android:layout_width">16dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:tint">@color/uteq_green_500</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="Texto.Fila" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>

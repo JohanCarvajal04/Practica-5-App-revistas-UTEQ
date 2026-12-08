@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Revistas UTEQ</string>
+    <string name="universidad">Universidad Técnica Estatal de Quevedo</string>
+
+    <string name="volver">Volver</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="abrir">Abrir</string>
+
+    <string name="titulo_revistas">Revistas científicas</string>
+    <string name="titulo_ediciones">Ediciones</string>
+    <string name="titulo_articulos">Artículos</string>
+
+    <string name="unidad_revistas">revistas</string>
+    <string name="unidad_ediciones">ediciones</string>
+    <string name="unidad_articulos">artículos</string>
+    <string name="vacio_revistas">No hay revistas disponibles por ahora.</string>
+    <string name="vacio_ediciones">Esta revista aún no tiene ediciones publicadas.</string>
+    <string name="vacio_articulos">Esta edición aún no tiene artículos.</string>
+    <string name="cargando">Cargando…</string>
+    <string name="aviso_anteriores">%1$s · mostrando datos anteriores</string>
+
+    <string name="ver_ediciones">Ver ediciones</string>
+    <string name="ver_articulos">Ver artículos</string>
+    <string name="portada_revista">Portada de la revista</string>
+    <string name="portada_edicion">Portada de la edición</string>
+    <string name="sin_resumen">Sin resumen disponible.</string>
+    <string name="leer_resumen">Toca la tarjeta para leer el resumen</string>
+    <string name="pdf">PDF</string>
+    <string name="html">HTML</string>
+    <string name="edicion_vol_num">Vol. %1$s, Núm. %2$s</string>
+
+    <string name="descarga_iniciada">Descargando PDF…</string>
+    <string name="descarga_lista">PDF guardado en Descargas</string>
+    <string name="descarga_error">No se pudo descargar el PDF</string>
+    <string name="enlace_invalido">Enlace no válido</string>
+    <string name="sin_visor_pdf">No hay una app para abrir PDF</string>
+    <string name="error_pagina">No se pudo cargar la página</string>
+    <string name="sobrelinea">REVISTAS CIENTÍFICAS UTEQ</string>
+    <string name="universidad_2l">Universidad Técnica\nEstatal de Quevedo</string>
+    <string name="marca">UTEQ</string>
+    <string name="ayuda_revistas">Elige una revista para explorar sus ediciones.</string>
+    <string name="seccion_revistas">Revistas disponibles</string>
+    <string name="seccion_ediciones">Ediciones publicadas</string>
+    <string name="seccion_articulos">Artículos de la edición</string>
+    <plurals name="registros">
+        <item quantity="one">%d registro</item>
+        <item quantity="other">%d registros</item>
+    </plurals>
+    <plurals name="ediciones_n">
+        <item quantity="one">%d edición</item>
+        <item quantity="other">%d ediciones</item>
+    </plurals>
+</resources>
